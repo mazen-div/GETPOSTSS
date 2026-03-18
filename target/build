@@ -1,0 +1,99 @@
+{
+  "last_build_time": 1773842360740,
+  "last_update_time": 1773842360740,
+  "last_bal_toml_update_time": 1773842155485,
+  "distribution_version": "2201.13.1",
+  "last_modified_time": {
+    "getcomment": 1773842346793
+  },
+  "last_build_options": {
+    "testReport": false,
+    "codeCoverage": false,
+    "skipTests": true,
+    "compilationOptions": {
+      "experimental": false,
+      "cloud": "",
+      "sticky": true,
+      "dumpGraph": false,
+      "dumpRawGraphs": false,
+      "lockingMode": "HARD"
+    }
+  },
+  "src_meta_info": [
+    {
+      "file": "F:\\LProjects\\getcomment\\agents.bal",
+      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1,
+      "lastModifiedTime": 1773842155491
+    },
+    {
+      "file": "F:\\LProjects\\getcomment\\automation.bal",
+      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1,
+      "lastModifiedTime": 1773842155520
+    },
+    {
+      "file": "F:\\LProjects\\getcomment\\Ballerina.toml",
+      "hash": "41db9dd540563c406858281181df015ec709ce7ee9f0f788ea9488e0810dd388",
+      "size": 141,
+      "lastModifiedTime": 1773842155485
+    },
+    {
+      "file": "F:\\LProjects\\getcomment\\config.bal",
+      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1,
+      "lastModifiedTime": 1773842155489
+    },
+    {
+      "file": "F:\\LProjects\\getcomment\\connections.bal",
+      "hash": "408013610c90159bf4441d699fdb37e1b8e4f251b116d045d3f4856b65d9e101",
+      "size": 157,
+      "lastModifiedTime": 1773842346793
+    },
+    {
+      "file": "F:\\LProjects\\getcomment\\data_mappings.bal",
+      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1,
+      "lastModifiedTime": 1773842155517
+    },
+    {
+      "file": "F:\\LProjects\\getcomment\\functions.bal",
+      "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1,
+      "lastModifiedTime": 1773842155492
+    },
+    {
+      "file": "F:\\LProjects\\getcomment\\main.bal",
+      "hash": "6c3364b305499db9f1288ecdb8b4c9462bf7dd8e5c6a35e3347526eb0d697b70",
+      "size": 864,
+      "lastModifiedTime": 1773842346759
+    },
+    {
+      "file": "F:\\LProjects\\getcomment\\types.bal",
+      "hash": "0408ef13e8168d95dfd431653be7ebc0054efa3ac80b707a26f1f1e2bc709b9c",
+      "size": 154,
+      "lastModifiedTime": 1773842346715
+    }
+  ],
+  "target_exec_meta_info": {
+    "file": "F:\\LProjects\\getcomment\\target\\backup\\bin\\getcomment.jar",
+    "hash": "58a259eb1b0cac60423f537a2b1585b0642b67889bef3a434db5f0280b86b815",
+    "size": 45817041,
+    "lastModifiedTime": 1773842368463
+  },
+  "settings_meta_info": {
+    "file": "C:\\Users\\mazen\\.ballerina\\Settings.toml",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "lastModifiedTime": 1773241310345
+  },
+  "ballerina_toml_meta_info": {
+    "file": "F:\\LProjects\\getcomment\\Ballerina.toml",
+    "hash": "41db9dd540563c406858281181df015ec709ce7ee9f0f788ea9488e0810dd388",
+    "size": 141,
+    "lastModifiedTime": 1773842155485
+  },
+  "imports": [
+    "ballerina/http"
+  ]
+}

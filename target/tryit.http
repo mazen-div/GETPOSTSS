@@ -1,0 +1,16 @@
+/*
+### Try Service: 'api' (http://localhost:8080/api)
+
+*/
+
+/*
+#### GET /comments/{id}
+
+**Path Parameters:**
+- `id` [integer] (Required)
+
+
+*/
+###
+GET http://localhost:8080/api/comments/{id}
+

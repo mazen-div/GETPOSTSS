@@ -1,0 +1,7 @@
+Request to "http://localhost:8080/api/comments/{id}" has missing required parameters:
+
+Path Parameters:
+  - id
+
+
+Please provide values for these parameters before sending the request.
